@@ -65,3 +65,5 @@ prisma/migrations/
 backend/assets/profiles/
 backend/assets/reports/
 # Keep backend/assets/icons/ for system icons like bell.png
+
+.vercel
